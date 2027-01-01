@@ -56,22 +56,6 @@ I build on **AWS, Python, and GenAI** — RAG pipelines, agentic workflows, clou
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=madhuO77&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhuO77&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=madhuO77&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
 
 <div align="center">
 
