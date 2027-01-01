@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Madhu+T+K+%F0%9F%91%8B;AWS+Student+Builder+Group+Leader+%7C+DBIT;Building+on+Cloud+%7C+AI+%7C+DevOps;%F0%9F%9F%A2+Open+to+Work+%26+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Madhu+T+K+%F0%9F%91%8B;AWS+Student+Builder+Group+Leader+%7C+DBIT;Building+on+Cloud+%7C+AI+%7C+DevOps" alt="Typing SVG" />
 
 <br/>
 
@@ -59,6 +59,6 @@ I build on **AWS, Python, and GenAI** — RAG pipelines, agentic workflows, clou
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=%F0%9F%93%8D+Bengaluru%2C+India+%C2%B7+Open+to+Work+%26+Internship+%E2%80%94+madhutk2005%40gmail.com" alt="Footer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=3000&color=FF9900&center=true&vCenter=true&multiline=true&width=800&height=40&lines=%F0%9F%93%8D+Bengaluru%2C+India+%C2%B7+Open+to+Work+%26+Internship+%E2%80%94+madhutk2005%40gmail.com" alt="Footer" />
 
 </div>
