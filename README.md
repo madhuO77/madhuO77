@@ -57,7 +57,25 @@ I build on **AWS, Python, and GenAI** — RAG pipelines, agentic workflows, clou
 ---
 
 
+---
+
 <div align="center">
+
+### 🌟 Want to become an AWS Student Builder Group Leader?
+
+If you're a student and want to start an AWS Student Builder Group at your institution — I'd love to help you get there.
+
+**Connect with me on LinkedIn and send the message `AWS SBG`** — I'll guide you through the process.
+
+<a href="https://linkedin.com/in/madhu077" target="_blank">
+  <img src="https://img.shields.io/badge/Let's+Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+*Thanks for stopping by — hope to see you building on the cloud soon! ☁️*
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=3000&color=FF9900&center=true&vCenter=true&multiline=true&width=800&height=40&lines=%F0%9F%93%8D+Bengaluru%2C+India+%C2%B7+Open+to+Work+%26+Internship+%E2%80%94+madhutk2005%40gmail.com" alt="Footer" />
 
