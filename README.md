@@ -1,18 +1,19 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Madhu+T+K+👋;AWS+Student+Builder+Group+Leader;Cloud+%7C+AI+%7C+DevOps+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Madhu+T+K+%F0%9F%91%8B;CSE+Student+%40+DBIT+Bengaluru;AWS+Student+Builder+Group+Leader;Building+on+Cloud+%7C+AI+%7C+DevOps;%F0%9F%9F%A2+Open+to+Work+%26+Internships" alt="Typing SVG" />
 
 <br/>
 
-<a href="https://linkedin.com/in/madhu077" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-madhu077-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://instagram.com/madhu_kanaka_77" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-madhu__kanaka__77-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://x.com/Madhutk2005" target="_blank">
-  <img src="https://img.shields.io/badge/X-Madhutk2005-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
-</a>
+<a href="https://linkedin.com/in/madhu077" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/madhuO77" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://x.com/madhuO77" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://instagram.com/madhu_kanaka_77" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.facebook.com/madhuO77" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://builder.aws.com/community/@kanaka77" target="_blank"><img src="https://img.shields.io/badge/AWS_Builder-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" /></a>
+<a href="mailto:madhutk2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=madhuO77&color=FF9900&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
 </div>
 
@@ -20,21 +21,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science & Engineering** student at **Don Bosco Institute of Technology (DBIT), Bengaluru**, and the **AWS Student Builder Group Leader** on campus.
+CSE student at **DBIT, Bengaluru** · AWS Student Builder Group Leader · Agentic AI Intern @ Innomatics Research Labs
 
-I'm passionate about **Cloud Computing, AWS, DevOps, AI/ML, and backend development** — learning through hands-on building and real-world projects. I run the **AWS Student Builders Group at DBIT**, where I help students learn, build, and collaborate in the cloud ecosystem through workshops, events, and community-driven initiatives.
-
----
-
-## 🎯 What I Work On
-
-| Domain | Focus |
-|---|---|
-| ☁️ **Cloud Computing** | AWS services, architecture, and best practices |
-| 🤖 **Artificial Intelligence** | ML pipelines, Generative AI, Amazon Bedrock |
-| ⚙️ **DevOps** | CI/CD, Infrastructure as Code, automation |
-| 🔧 **Backend Technologies** | APIs, server-side development, cloud-native apps |
-| 🏛️ **Community Building** | Student tech communities, events, workshops |
+I build on **AWS, Python, and GenAI** — RAG pipelines, agentic workflows, cloud-native deployments, and full-stack apps. On campus, I lead the **AWS Student Builders Group**, running workshops and events that give students hands-on cloud experience.
 
 ---
 
@@ -45,12 +34,25 @@ I'm passionate about **Cloud Computing, AWS, DevOps, AI/ML, and backend developm
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 
 </div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Stack | About |
+|---|---|---|
+| **TruthGuard** | Flask · Python · NLP · Gemini AI | AI-powered misinformation detection with BERT, VADER sentiment, NER, and fact-checking APIs |
+| **AWS Typing Challenge** | React · Tailwind · Vite | Live typing competition with real-time WPM tracking and leaderboard — built for an AWS SBG event |
+| **Cloud HA Deployment** | AWS · Azure | Two-tier and three-tier apps with multi-zone HA, auto scaling, and load balancing |
+| **Agentic AI Workflows** | LangGraph · FastAPI | RAG assistants and GenAI pipelines with HITL orchestration and semantic retrieval |
 
 ---
 
@@ -58,34 +60,21 @@ I'm passionate about **Cloud Computing, AWS, DevOps, AI/ML, and backend developm
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kanaka2001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanaka2001&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=madhuO77&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhuO77&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kanaka2001&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=madhuO77&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 🏛️ AWS Student Builders Group — DBIT
-
-The **AWS Student Builders Group at DBIT** is a student-led community bringing together builders, learners, and cloud enthusiasts on campus.
-
-> - 🛠️ Hands-on cloud workshops and lab events
-> - 🎤 Industry talks and certification prep sessions
-> - 🤝 Peer learning network for AWS and AI/ML
-> - 🌐 Connected to the global AWS builder community
->
-> 📅 **Upcoming events:** [awsevents.dbit.edu.in](https://awsevents.dbit.edu.in/)
-
----
-
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=kanaka2001&color=FF9900&style=flat-square&label=Profile+Views" alt="Profile Views" />
+*📍 Bengaluru, India · 🟢 Open to internships — [madhutk2005@gmail.com](mailto:madhutk2005@gmail.com)*
 
 </div>
